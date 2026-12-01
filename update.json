@@ -1,8 +1,8 @@
 {
-  "versionName": "4.3.6",
-  "versionCode": 436,
-  "tagName": "v4.3.6",
+  "versionName": "4.3.7",
+  "versionCode": 437,
+  "tagName": "v4.3.7",
   "releaseDate": "2026-12-01",
-  "description": "- Server Dengar Bersama resmi pindah 100% ke server Cloudflare PersLrys milik Elbemper (wss://perslrys-listen.perslrys.workers.dev/ws), menghapus server pihak luar Metro\n- Link undangan Dengar Bersama kini menggunakan domain resmi PersLrys Cloudflare (perslrys-listen.perslrys.workers.dev/listen)\n- Metode Login baru menggunakan Google OAuth 2.0 resmi via Cloudflare langsung di browser (aman, tanpa mengetik password di aplikasi, menampilkan foto profil asli Google)\n- Semua server lirik dan sumber musik online tetap aktif dan utuh",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.3.6/PersLrys-4.3.6.apk"
+  "description": "- Perbaikan bug teks dan bug icon di halaman Dev (icon profil Dev Elbemper serta logo asli YouTube & TikTok)\n- Optimasi animasi pembuka aplikasi (Splash Screen) agar lebih halus dan bebas patah-patah",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.3.7/PersLrys-4.3.7.apk"
 }
