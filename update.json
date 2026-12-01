@@ -1,8 +1,8 @@
 {
-  "versionName": "4.3.5",
-  "versionCode": 435,
-  "tagName": "v4.3.5",
-  "releaseDate": "2026-11-25",
-  "description": "- Dynamic Island True Hide (Opacity 0%): Otomatis menghilang sepenuhnya jika tidak disentuh selama 5 detik\n- Geser sedikit dari bagian atas ke bawah untuk memunculkan kembali (unhide) Dynamic Island ke Opacity 100%\n- Animasi halus (fade, scale & slide) saat Dynamic Island hide dan unhide\n- Rilis resmi kini diunggah langsung ke GitHub Releases lengkap dengan catatan perubahan",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.3.5/PersLrys-4.3.5.apk"
+  "versionName": "4.3.6",
+  "versionCode": 436,
+  "tagName": "v4.3.6",
+  "releaseDate": "2026-12-01",
+  "description": "- Server Dengar Bersama resmi pindah 100% ke server Cloudflare PersLrys milik Elbemper (wss://perslrys-listen.perslrys.workers.dev/ws), menghapus server pihak luar Metro\n- Link undangan Dengar Bersama kini menggunakan domain resmi PersLrys Cloudflare (perslrys-listen.perslrys.workers.dev/listen)\n- Metode Login baru menggunakan Google OAuth 2.0 resmi via Cloudflare langsung di browser (aman, tanpa mengetik password di aplikasi, menampilkan foto profil asli Google)\n- Semua server lirik dan sumber musik online tetap aktif dan utuh",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.3.6/PersLrys-4.3.6.apk"
 }
