@@ -1,8 +1,8 @@
 {
-  "versionName": "4.4.0",
-  "versionCode": 440,
-  "tagName": "v4.4.0",
+  "versionName": "4.4.1",
+  "versionCode": 441,
+  "tagName": "v4.4.1",
   "releaseDate": "2026-12-06",
-  "description": "- Fitur baru Chord Gitar Offline: deteksi chord otomatis di perangkat, rekomendasi Capo otomatis, mode Mudah / Kunci C / Asli, Transpos, edit chord manual, dan diagram fretboard gitar 6 senar\n- Fitur baru Studio Pembuat Poster Musik: 1-5 lagu, 6 tata letak, 8 rasio kanvas, efek kedalaman cutout subjek, peningkatan kualitas Tajam & HD, teks/stiker, serta ekspor Foto (PNG/JPG), Video MP4, & Motion Photo\n- Penyegaran UI Minimalis pada TopAppBar, navigasi mengambang, MiniPlayer, dan bar aksi bawah pemutar\n- Perbaikan total animasi intro & cold-start agar mulus tanpa lag atau patah-patah",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.0/PersLrys-4.4.0.apk"
+  "description": "- Minimalisasi TopAppBar: menghapus tombol Pengaturan, Recap, & Dengar Bersama di bagian atas\n- Animasi Morph-to-1 Downbar saat menggulir: bilah navigasi bawah menyusut halus menjadi 1 orb aktif\n- Revisi Halaman Tab 'Saya' (9 menu lengkap): Riwayat harian bergaya list, Statistik & Recap, Dengar Bersama, Kenali Musik, Ekualiser, Hubungkan & Sinkronisasi YouTube Music, Pindahkan Playlist Spotify, Pengaturan, dan Tentang PersLrys\n- Halaman Profil Dev / Tentang PersLrys baru dengan kartu pembaruan menyatu & tombol YouTube/TikTok",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.1/PersLrys-4.4.1.apk"
 }
