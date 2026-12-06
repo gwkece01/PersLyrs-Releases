@@ -1,8 +1,8 @@
 {
-  "versionName": "4.4.4",
-  "versionCode": 444,
-  "tagName": "v4.4.4",
+  "versionName": "4.4.5",
+  "versionCode": 445,
+  "tagName": "v4.4.5",
   "releaseDate": "2026-12-07",
-  "description": "- BottomDock melayang baru (margin 12dp, bawah 8dp + navigationBarsPadding): menggabungkan pill Mini Player 52dp (cover 36dp Coil sized, judul + artis fade 200ms saat ganti lagu, favorit, play/pause, next) + pill Navbar 56dp 4 tab (Beranda, Cari, Pustaka, Kamu) dengan indikator pill teal tipis (alpha 0.18) yang meluncur mulus\n- Animasi collapse/expand sinkron dari satu sumber progres (Animatable + spring damping 0.8 / StiffnessMediumLow) via NestedScrollConnection ber-histeresis (turun >24dp collapse ke lingkaran 56dp + pill Mini Player ringkas di kanan; naik >12dp, di paling atas, atau tap lingkaran langsung expand)\n- Performa 60-144Hz zero-recomposition (baca animasi hanya di Layout/graphicsLayer/DrawScope), pulse ikon aktif 1.0->1.1->1.0, pressed scale 0.92, hormati Remove Animations, serta build R8 + Baseline Profile",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.4/PersLrys-4.4.4.apk"
+  "description": "- Memulihkan animasi seret (drag-to-switch 1:1) di BottomDock: geser jari di sepanjang navbar untuk menggerakkan lensa Bubble Glass 1:1 (skala 1.06x, highlight tab 1.10x + haptic tick) lalu lepas untuk pindah tab dengan spring mulus\n- Memulihkan Bubble Glass UI sepenuhnya: menghubungkan toggle 'Transparent Downbar UI (Bubble Glass)' & 'Slim Navigation Bar' ke BottomDock (mode kaca transparan + specular rim + lensa gelembung bercahaya vs mode solid)\n- Tetap mempertahankan seluruh arsitektur collapse/expand 60-144Hz zero-recomposition (NestedScrollConnection ber-histeresis >24dp turun / >12dp naik, single Animatable + spring, Coil 36dp, R8 & Baseline Profile)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.5/PersLrys-4.4.5.apk"
 }
