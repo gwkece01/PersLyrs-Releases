@@ -1,8 +1,8 @@
 {
-  "versionName": "4.3.8",
-  "versionCode": 438,
-  "tagName": "v4.3.8",
-  "releaseDate": "2026-12-02",
-  "description": "- Perbaikan total error 'browse failed with HTTP 401' pada halaman artis/album serta pencarian (Telusuri) yang macet loading\n- Memisahkan sesi Login Google OAuth 2.0 dari cookie/DataSyncId YouTube Web lama agar tidak konflik dengan YouTube Music\n- Pembersihan otomatis sesi DataSyncId/cookie kadaluarsa saat start + pemulihan otomatis HTTP 401 tanpa perlu hapus data aplikasi atau keluar akun",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.3.8/PersLrys-4.3.8.apk"
+  "versionName": "4.4.0",
+  "versionCode": 440,
+  "tagName": "v4.4.0",
+  "releaseDate": "2026-12-06",
+  "description": "- Fitur baru Chord Gitar Offline: deteksi chord otomatis di perangkat, rekomendasi Capo otomatis, mode Mudah / Kunci C / Asli, Transpos, edit chord manual, dan diagram fretboard gitar 6 senar\n- Fitur baru Studio Pembuat Poster Musik: 1-5 lagu, 6 tata letak, 8 rasio kanvas, efek kedalaman cutout subjek, peningkatan kualitas Tajam & HD, teks/stiker, serta ekspor Foto (PNG/JPG), Video MP4, & Motion Photo\n- Penyegaran UI Minimalis pada TopAppBar, navigasi mengambang, MiniPlayer, dan bar aksi bawah pemutar\n- Perbaikan total animasi intro & cold-start agar mulus tanpa lag atau patah-patah",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.0/PersLrys-4.4.0.apk"
 }
