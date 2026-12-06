@@ -1,8 +1,8 @@
 {
-  "versionName": "4.4.2",
-  "versionCode": 442,
-  "tagName": "v4.4.2",
-  "releaseDate": "2026-12-06",
-  "description": "- Perombakan total animasi Recap Story: bebas error, bebas teks terbalik, dan bebas teks tertimpa\n- Segmented Progress Bar halus 60-144Hz, ketuk kanan/kiri, geser pindah slide, tekan tahan jeda Recap & audio, serta latar aurora mesh halus\n- 9 slide sinematik lengkap: Intro dinamis 2026, Counter Menit & Jam, Lagu & Artis Teratas #1, 5 Lagu & Artis Teratas, Eksplorasi Album, Gaya Dengar Kamu (Persona), serta Bagikan Recap PNG (1080x1920) & Simpan Playlist Recap",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.2/PersLrys-4.4.2.apk"
+  "versionName": "4.4.3",
+  "versionCode": 443,
+  "tagName": "v4.4.3",
+  "releaseDate": "2026-12-07",
+  "description": "- Optimasi total Cold Start & Main Thread: memindahkan inisialisasi berat (Room DB, Coil, Download/Cache, DataStore, ExoPlayer/Media3) keluar dari Application/MainActivity ke Dispatchers.IO via StartupViewModel & AndroidX App Startup\n- Integrasi AndroidX SplashScreen API (fade-out mulus) + animasi Splash Compose 60-144Hz zero-recomposition (graphicsLayer: logo scale 0.8->1f 500ms, teks fade-in 200ms, maks <=1.5 detik) dan transisi Crossfade 300ms ke Beranda\n- Perbaikan Beranda anti lag & anti layar kosong: skeleton/shimmer ringan tampil seketika dari frame 0, cover album Coil memakai .size() sesuai ukuran layar + crossfade + memory/disk cache, serta stabilitas Compose (@Immutable, key stabil, compose_compiler_config.conf)\n- Build rilis penuh dengan R8 (minify + shrinkResources) & ART Baseline Profile (assets/dexopt/baseline.prof) tertanam untuk performa startup & scroll jauh lebih ringan",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.3/PersLrys-4.4.3.apk"
 }
