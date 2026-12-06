@@ -1,8 +1,8 @@
 {
-  "versionName": "4.4.1",
-  "versionCode": 441,
-  "tagName": "v4.4.1",
+  "versionName": "4.4.2",
+  "versionCode": 442,
+  "tagName": "v4.4.2",
   "releaseDate": "2026-12-06",
-  "description": "- Minimalisasi TopAppBar: menghapus tombol Pengaturan, Recap, & Dengar Bersama di bagian atas\n- Animasi Morph-to-1 Downbar saat menggulir: bilah navigasi bawah menyusut halus menjadi 1 orb aktif\n- Revisi Halaman Tab 'Saya' (9 menu lengkap): Riwayat harian bergaya list, Statistik & Recap, Dengar Bersama, Kenali Musik, Ekualiser, Hubungkan & Sinkronisasi YouTube Music, Pindahkan Playlist Spotify, Pengaturan, dan Tentang PersLrys\n- Halaman Profil Dev / Tentang PersLrys baru dengan kartu pembaruan menyatu & tombol YouTube/TikTok",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.1/PersLrys-4.4.1.apk"
+  "description": "- Perombakan total animasi Recap Story (referensi Auvalys, gaya PersLrys): bebas error, bebas teks terbalik, dan bebas teks tertimpa\n- Segmented Progress Bar halus 60-144Hz, ketuk kanan/kiri, geser pindah slide, tekan tahan jeda Recap & audio, serta latar aurora mesh halus\n- 9 slide sinematik lengkap: Intro dinamis 2026, Counter Menit & Jam, Lagu & Artis Teratas #1, 5 Lagu & Artis Teratas, Eksplorasi Album, Gaya Dengar Kamu (Persona), serta Bagikan Recap PNG (1080x1920) & Simpan Playlist Recap",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.2/PersLrys-4.4.2.apk"
 }
