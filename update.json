@@ -1,8 +1,8 @@
 {
-  "versionName": "4.4.7",
-  "versionCode": 447,
-  "tagName": "v4.4.7",
+  "versionName": "4.4.8",
+  "versionCode": 448,
+  "tagName": "v4.4.8",
   "releaseDate": "2026-12-07",
-  "description": "- Komponen LyricsView baru beridentitas PersLrys: lirik sinkron per kata dengan interpolasi per frame (withFrameNanos), sapuan karaoke putih terang bertepi gradien 8dp + garis tipis teal di bawah kata aktif + efek angkat 2dp (150ms)\n- Chord 12sp bold teal sejajar di atas kata (TextLayoutResult.getBoundingBox) dengan pill aktif scale 0.8->1.0 bebas kedip, serta Strip Chord di atas lirik (label bagian Intro/Bait/Reff + satu pill geser animasi posisi & lebar + transisi ganti bagian 250ms geser 12dp)\n- Bar vertikal teal 4dp khas PersLrys meluncur halus di sisi kiri antar baris, scroll aktif 30% via animateScrollBy (450ms), fade mask atas-bawah Offscreen, 3 bar instrumental bernafas (offset 120ms), tap seek ripple teal, dan pill 'Sinkron ulang' otomatis setelah 3 detik\n- Mini Player BottomDock diperbarui: latar kaca adaptif warna cover dominan (Palette 450ms), progress bar real-time 120Hz di tepi bawah, judul marquee geser terarah, gestur geser kiri/kanan untuk ganti lagu, geser atas buka pemutar, geser bawah sembunyikan, dan tombol Play/Pause pill teal elastis",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.7/PersLrys-4.4.7.apk"
+  "description": "- Fisika animasi baru yang lebih padat & halus tanpa pantulan berlebih (spring 0.85/400, micro-spring 0.70/600, skala tekan tombol Play 0.86x, transisi latar 600ms, transisi dock 200ms)\n- Mini Player disusun ulang sebagai kartu melayang 60dp sudut 18dp dengan cover 44dp berbayangan lembut, tombol Play/Pause 44dp bersih tanpa lingkaran ramai, garis progres real-time 2dp 120Hz, tint kaca warna cover dominan, dan gestur geser kiri/kanan ganti lagu + atas buka pemutar + bawah sembunyikan\n- Full Player baru: Top Bar dengan tombol tutup, switcher geser Sampul/Lirik/Chord, tombol Perangkat Keluaran & Menu Pemutar (adaptif jadi Layar Penuh & Menu Lirik saat lirik terbuka), waktu tabular (tnum), 5 tombol transportasi ikonik (Acak, Sebelumnya, Play/Pause 72dp, Berikutnya, Ulangi), dan Bottom Action Dock 4 tombol sejajar (Lirik, Timer live, Antrean, Bagikan)\n- Menu Pemutar terstruktur (Header Lagu + 4 kapsul cepat Timer/Radio/Bagikan/Playlist + kartu grup Lagu & kartu grup Suara), sheet Tempo dan Nada (BarSlider 0.5x-2.0x & -12..+12 semiton), sheet Bagikan baru, serta header Antrean lengkap dengan Acak, Ulangi, Kunci, & Hapus lagu sudah diputar",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.8/PersLrys-4.4.8.apk"
 }
