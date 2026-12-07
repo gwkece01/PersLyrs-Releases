@@ -1,8 +1,8 @@
 {
-  "versionName": "4.4.6",
-  "versionCode": 446,
-  "tagName": "v4.4.6",
+  "versionName": "4.4.7",
+  "versionCode": 447,
+  "tagName": "v4.4.7",
   "releaseDate": "2026-12-07",
-  "description": "- Bahasa desain baru PersLrys 'Bar Motif' di seluruh layar pemutar (#0B1114, #121A1E, aksen teal #19D3C5, sudut 24-28dp tanpa garis pembatas tebal, 1 token gerak terpusat BarMotifMotion)\n- Transisi Mini->Full Player dengan lintasan cover melengkung (kurva Bezier kuadratik), warna latar dominan cover via Palette (animateColorAsState 400ms), kontrol stagger 40ms/baris, serta gestur geser ke kanan untuk menyembunyikan layar pemutar (+ tab 3-bar kanan untuk memunculkan kembali)\n- Antrean (Queue) dengan handle 3 bar, stagger 30ms maks 10 item, equalizer 3 bar lagu aktif, dan drag reorder scale 1.03; Timer Tidur & Output Perangkat berupa sheet bawah dengan satu komponen BarSlider 24-bar berbasis 1 Canvas, roll angka menit, chip toggle geser, & indikator bar teal geser\n- Menu Opsi Lirik berupa popup Container Transform yang tumbuh dari tombolnya (grid 2 kolom tile toggle stagger 30ms + aksi ripple teal), Cari Lirik inline (tanpa dialog, lirik belakang redup 0.3 + 3 bar loading), Sumber Lirik kartu horizontal snap dengan badge 'Sinkron per kata', dan BarMotifToast 2,5 detik",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.6/PersLrys-4.4.6.apk"
+  "description": "- Komponen LyricsView baru beridentitas PersLrys: lirik sinkron per kata dengan interpolasi per frame (withFrameNanos), sapuan karaoke putih terang bertepi gradien 8dp + garis tipis teal di bawah kata aktif + efek angkat 2dp (150ms)\n- Chord 12sp bold teal sejajar di atas kata (TextLayoutResult.getBoundingBox) dengan pill aktif scale 0.8->1.0 bebas kedip, serta Strip Chord di atas lirik (label bagian Intro/Bait/Reff + satu pill geser animasi posisi & lebar + transisi ganti bagian 250ms geser 12dp)\n- Bar vertikal teal 4dp khas PersLrys meluncur halus di sisi kiri antar baris, scroll aktif 30% via animateScrollBy (450ms), fade mask atas-bawah Offscreen, 3 bar instrumental bernafas (offset 120ms), tap seek ripple teal, dan pill 'Sinkron ulang' otomatis setelah 3 detik\n- Mini Player BottomDock diperbarui: latar kaca adaptif warna cover dominan (Palette 450ms), progress bar real-time 120Hz di tepi bawah, judul marquee geser terarah, gestur geser kiri/kanan untuk ganti lagu, geser atas buka pemutar, geser bawah sembunyikan, dan tombol Play/Pause pill teal elastis",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.7/PersLrys-4.4.7.apk"
 }
