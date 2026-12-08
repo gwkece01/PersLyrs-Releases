@@ -1,8 +1,8 @@
 {
-  "versionName": "4.5.4",
-  "versionCode": 455,
-  "tagName": "v4.5.4",
+  "versionName": "4.5.5",
+  "versionCode": 456,
+  "tagName": "v4.5.5",
   "releaseDate": "2026-12-09",
-  "description": "- Fix error 'Spotify menolak permintaan Client-Token (HTTP 400)' dengan menyesuaikan header Content-Type tepat menjadi application/json sesuai syarat server Spotify\n- Memperbarui hash operasi Pathfinder v2 terbaru (libraryV3, fetchPlaylist, searchDesktop) sesuai CDN Spotify terkini serta menyempurnakan auto-refresh hash otomatis agar sinkronisasi playlist & Sampul Animasi Canvas berjalan lancar",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.5.4/PersLrys-4.5.4.apk"
+  "description": "- Fix tampilan halaman Login & Daftar Spotify (Google, Apple, Nomor Telepon) yang sebelumnya muncul kosong berwarna gelap\n- Menambahkan LayoutParams MATCH_PARENT pada WebView, melepas layer transisi AnimatedContent di sekitar WebView, serta menjaga cookie CSRF accounts.spotify.com tetap aman saat mengganti akun",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.5.5/PersLrys-4.5.5.apk"
 }
