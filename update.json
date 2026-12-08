@@ -1,8 +1,8 @@
 {
-  "versionName": "4.5.2",
-  "versionCode": 453,
-  "tagName": "v4.5.2",
-  "releaseDate": "2026-12-08",
-  "description": "- Fix error 'Sesi Spotify sudah kedaluwarsa' saat menekan tombol Sinkronkan Playlist di tab Kamu\n- Menambahkan pemanen & penyegar token Spotify Web Player otomatis via Desktop WebView sunyi (kompatibel TOTP Spotify terbaru) sehingga playlist & Sampul Animasi Canvas langsung sinkron tanpa perlu login ulang\n- Sinkronisasi playlist Spotify kini menggabungkan REST API (/me/playlists, /me/tracks), skema /items terbaru, data libraryV3 Web Player, dan fallback embed agar seluruh playlist otomatis masuk ke Pustaka PersLrys",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.5.2/PersLrys-4.5.2.apk"
+  "versionName": "4.5.3",
+  "versionCode": 454,
+  "tagName": "v4.5.3",
+  "releaseDate": "2026-12-09",
+  "description": "- Perombakan penuh engine Spotify ke Spotify Pathfinder v2 (pencegatan langsung /api/token + Client-Token resmi + auto-refresh query hash CDN) sehingga error 'Sesi Spotify sudah kedaluwarsa' teratasi dan playlist pribadi, Lagu Disukai, serta Sampul Animasi Canvas langsung tersinkron ke Pustaka PersLrys\n- Layar Pilih Akun Google kini selalu tampil secara eksplisit (prompt=select_account) dan sesi Spotify lama dibersihkan sebelum login/ganti akun\n- Layar Konfirmasi Akun Spotify baru: menampilkan foto profil, nama akun, @username, dan pratinjau playlist sebelum kamu menekan Hubungkan & Sinkronkan Akun Ini atau Pilih Akun Lain",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.5.3/PersLrys-4.5.3.apk"
 }
