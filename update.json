@@ -1,8 +1,8 @@
 {
-  "versionName": "4.5.1",
-  "versionCode": 452,
-  "tagName": "v4.5.1",
+  "versionName": "4.5.2",
+  "versionCode": 453,
+  "tagName": "v4.5.2",
   "releaseDate": "2026-12-08",
-  "description": "- Kartu Spotify di tab Kamu kini lebih minimalis & simetris dengan kartu YouTube Music (menghapus toggle Canvas, tombol impor tautan, dan tombol putuskan; sampul animasi Canvas tetap berjalan otomatis)\n- Menghilangkan teks placeholder 'google.user@gmail.com' pada kartu YouTube Music & ringkasan profil\n- Ikon menu Riwayat, Statistik & Recap, Dengar Bersama, Kenali Musik, Ekualiser, serta menu Aplikasi kini berwarna putih polos bersih dengan bingkai gelap selaras tema PersLrys (tanpa warna neon)",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.5.1/PersLrys-4.5.1.apk"
+  "description": "- Fix error 'Sesi Spotify sudah kedaluwarsa' saat menekan tombol Sinkronkan Playlist di tab Kamu\n- Menambahkan pemanen & penyegar token Spotify Web Player otomatis via Desktop WebView sunyi (kompatibel TOTP Spotify terbaru) sehingga playlist & Sampul Animasi Canvas langsung sinkron tanpa perlu login ulang\n- Sinkronisasi playlist Spotify kini menggabungkan REST API (/me/playlists, /me/tracks), skema /items terbaru, data libraryV3 Web Player, dan fallback embed agar seluruh playlist otomatis masuk ke Pustaka PersLrys",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.5.2/PersLrys-4.5.2.apk"
 }
