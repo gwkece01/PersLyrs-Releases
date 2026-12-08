@@ -1,8 +1,8 @@
 {
-  "versionName": "4.4.10",
-  "versionCode": 450,
-  "tagName": "v4.4.10",
-  "releaseDate": "2026-12-07",
-  "description": "- Fix bug pop-up update/changelog versi lama yang muncul lagi setelah selesai memperbarui aplikasi\n- Pop-up saat membuka aplikasi kini hanya tampil jika benar-benar tersedia pembaruan online yang lebih baru\n- Catatan perubahan di Pengaturan kini otomatis menampilkan info versi terpasang secara akurat dengan pengecekan versionCode & anti-cache terbaru",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.4.10/PersLrys-4.4.10.apk"
+  "versionName": "4.5.0",
+  "versionCode": 451,
+  "tagName": "v4.5.0",
+  "releaseDate": "2026-12-08",
+  "description": "- Fitur Hubungkan Spotify bertema Hijau Spotify (Spotify Green) dengan ikon Spotify di kiri atas\n- Mendukung Masuk & Daftar akun Spotify menggunakan Google, Apple, Nomor Telepon, dan Email Spotify langsung di peramban aman HTTPS terverifikasi\n- Sinkronisasi otomatis playlist pribadi & Lagu Disukai Spotify ke Pustaka PersLrys tanpa duplikat, lengkap dengan progres sinkronisasi real-time\n- Sampul Animasi Spotify (Canvas) kini otomatis tampil di layar pemutar penuh saat akun Spotify terhubung (lengkap dengan sakelar on/off di tab Kamu)\n- Pembaruan 5 ikon tombol menu di tab Kamu (Riwayat, Statistik & Recap, Dengar Bersama, Kenali Musik, Ekualiser) menjadi bergaya soft & lebih nyaman dipandang",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.5.0/PersLrys-4.5.0.apk"
 }
