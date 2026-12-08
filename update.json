@@ -1,8 +1,8 @@
 {
-  "versionName": "4.5.5",
-  "versionCode": 456,
-  "tagName": "v4.5.5",
+  "versionName": "4.6.0",
+  "versionCode": 457,
+  "tagName": "v4.6.0",
   "releaseDate": "2026-12-09",
-  "description": "- Fix tampilan halaman Login & Daftar Spotify (Google, Apple, Nomor Telepon) yang sebelumnya muncul kosong berwarna gelap\n- Menambahkan LayoutParams MATCH_PARENT pada WebView, melepas layer transisi AnimatedContent di sekitar WebView, serta menjaga cookie CSRF accounts.spotify.com tetap aman saat mengganti akun",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.5.5/PersLrys-4.5.5.apk"
+  "description": "- Fix transfer playlist & Lagu Disukai Spotify yang sebelumnya tidak tampil di Pustaka (perbaikan bookmarkedAt + auto-repair playlist Spotify terdahulu + flatten Pathfinder v2)\n- Redesign tab Pustaka menjadi tampilan Grid Folder / Bungkusan 2 kolom yang rapi (tidak lagi menumpuk daftar lagu ke bawah)\n- Semua playlist Spotify kini terkelompok rapi dalam 1 Folder Spotify, dan lagu/playlist lama otomatis masuk ke folder Lagu Disukai, Lagu Diunduh, serta Playlist Lama\n- Pengguna bisa rename semua folder (menu 3 titik / tahan lama), membuat Folder Kosong bertema bebas, serta menambahkan lagu langsung dari Pustaka atau pencarian YouTube Music",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.6.0/PersLrys-4.6.0.apk"
 }
