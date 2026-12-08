@@ -1,8 +1,8 @@
 {
-  "versionName": "4.5.0",
-  "versionCode": 451,
-  "tagName": "v4.5.0",
+  "versionName": "4.5.1",
+  "versionCode": 452,
+  "tagName": "v4.5.1",
   "releaseDate": "2026-12-08",
-  "description": "- Fitur Hubungkan Spotify bertema Hijau Spotify (Spotify Green) dengan ikon Spotify di kiri atas\n- Mendukung Masuk & Daftar akun Spotify menggunakan Google, Apple, Nomor Telepon, dan Email Spotify langsung di peramban aman HTTPS terverifikasi\n- Sinkronisasi otomatis playlist pribadi & Lagu Disukai Spotify ke Pustaka PersLrys tanpa duplikat, lengkap dengan progres sinkronisasi real-time\n- Sampul Animasi Spotify (Canvas) kini otomatis tampil di layar pemutar penuh saat akun Spotify terhubung (lengkap dengan sakelar on/off di tab Kamu)\n- Pembaruan 5 ikon tombol menu di tab Kamu (Riwayat, Statistik & Recap, Dengar Bersama, Kenali Musik, Ekualiser) menjadi bergaya soft & lebih nyaman dipandang",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.5.0/PersLrys-4.5.0.apk"
+  "description": "- Kartu Spotify di tab Kamu kini lebih minimalis & simetris dengan kartu YouTube Music (menghapus toggle Canvas, tombol impor tautan, dan tombol putuskan; sampul animasi Canvas tetap berjalan otomatis)\n- Menghilangkan teks placeholder 'google.user@gmail.com' pada kartu YouTube Music & ringkasan profil\n- Ikon menu Riwayat, Statistik & Recap, Dengar Bersama, Kenali Musik, Ekualiser, serta menu Aplikasi kini berwarna putih polos bersih dengan bingkai gelap selaras tema PersLrys (tanpa warna neon)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.5.1/PersLrys-4.5.1.apk"
 }
