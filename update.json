@@ -1,8 +1,8 @@
 {
-  "versionName": "4.6.1",
-  "versionCode": 458,
-  "tagName": "v4.6.1",
-  "releaseDate": "2026-12-09",
-  "description": "- Memisahkan penuh Login Akun PersLrys (Google OAuth) dari koneksi sinkronisasi YouTube Music agar tidak saling menimpa atau memutus sesi\n- Kartu Akun PersLrys baru di tab Kamu: tombol Masuk Akun PersLrys langsung tersedia saat keluar (TAMU), serta tombol Ganti Akun dan Keluar saat aktif\n- Kartu & halaman Login YouTube Music kini khusus untuk sinkronisasi pustaka (sama seperti Spotify), lengkap dengan tombol Putuskan YouTube Music secara mandiri",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.6.1/PersLrys-4.6.1.apk"
+  "versionName": "4.7.0",
+  "versionCode": 459,
+  "tagName": "v4.7.0",
+  "releaseDate": "2026-12-10",
+  "description": "- Redesign total layar Dengar Bersama (palet obsidian-teal #06090C / #19D3C5, font Manrope 500/700/800, tab Ruang & Obrolan umum dengan bar penanda bergeser halus)\n- Layar Ruang baru: kartu aksi Buat ruang & Pakai kode (76dp), daftar ruang Sedang mengudara dengan stagger animasi 60fps, equalizer mini 3 bar, dan roll angka pendengar\n- Layar Obrolan umum baru: status orang online realtime, bubble pesan optimistis, kartu undangan ruang dengan tombol Gabung, indikator mengetik, dan fitur tekan lama untuk lapor pelanggaran (SARA/bullying)\n- Wajib masuk Akun PersLrys agar memiliki Username resmi, lengkap dengan pengecekan status peringatan & ban akun dari Web Admin PersLrys",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.7.0/PersLrys-4.7.0.apk"
 }
