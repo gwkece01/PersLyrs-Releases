@@ -1,8 +1,8 @@
 {
-  "versionName": "4.7.0",
-  "versionCode": 459,
-  "tagName": "v4.7.0",
+  "versionName": "4.7.1",
+  "versionCode": 460,
+  "tagName": "v4.7.1",
   "releaseDate": "2026-12-10",
-  "description": "- Redesign total layar Dengar Bersama (palet obsidian-teal #06090C / #19D3C5, font Manrope 500/700/800, tab Ruang & Obrolan umum dengan bar penanda bergeser halus)\n- Layar Ruang baru: kartu aksi Buat ruang & Pakai kode (76dp), daftar ruang Sedang mengudara dengan stagger animasi 60fps, equalizer mini 3 bar, dan roll angka pendengar\n- Layar Obrolan umum baru: status orang online realtime, bubble pesan optimistis, kartu undangan ruang dengan tombol Gabung, indikator mengetik, dan fitur tekan lama untuk lapor pelanggaran (SARA/bullying)\n- Wajib masuk Akun PersLrys agar memiliki Username resmi, lengkap dengan pengecekan status peringatan & ban akun dari Web Admin PersLrys",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.7.0/PersLrys-4.7.0.apk"
+  "description": "- Layar isi ruang Dengar Bersama (ruang publik) baru: Header LIVE 3 bar teal, Panggung radius 28dp dengan latar warna dominan cover (Palette 500ms) & progress 40 bar dalam satu Canvas, baris avatar pendengar overlap dengan lencana Host 3 bar, serta Dock Aksi sesuai peran Host/Pendengar\n- 4 Sheet bawah baru dengan handle 3 bar & animasi spring: Berikutnya (drag reorder & geser hapus untuk Host), Tambah lagu / Minta lagu (cari YouTube debounce 300ms + Pilih dari playlist + morph tombol), Permintaan (terima/tolak lagu dengan animasi menyusut), dan Bagikan (8 kotak kode flip stagger + QR code)\n- Panel Obrolan ruang baru yang bisa diperluas/diciutkan menjadi 1 baris pesan terakhir, lengkap dengan input mengikuti keyboard\n- Username Dengar Bersama kini menggunakan username yang ditetapkan sendiri oleh pengguna (tidak lagi diambil otomatis dari nama akun Google)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.7.1/PersLrys-4.7.1.apk"
 }
