@@ -1,8 +1,8 @@
 {
-  "versionName": "4.7.2",
-  "versionCode": 461,
-  "tagName": "v4.7.2",
+  "versionName": "4.7.3",
+  "versionCode": 462,
+  "tagName": "v4.7.3",
   "releaseDate": "2026-12-10",
-  "description": "- Fix kotak ketik Obrolan ruang agar selalu terlihat jelas tepat di atas keyboard seperti di Obrolan umum, sekaligus optimasi tata letak ruang (saat obrolan dibuka hanya menampilkan Banner Poster Lagu & Obrolan ruang yang luas; saat obrolan disembunyikan menampilkan menu Berikutnya, Tambah/Minta lagu, Permintaan, dan Bagikan)\n- Fitur Scan QR baru di menu Pakai kode (tab Masukkan kode & Scan QR berbasis kamera langsung + tombol senter)\n- Fitur durasi waktu ruang (minimal 10 menit, maksimal 24 jam) yang otomatis menutup & menonaktifkan ruang saat waktu habis, ditambah menu Tambah waktu ruang & Nonaktifkan ruang di titik tiga kanan atas khusus pembuat ruang\n- Fix isolasi username Dengar Bersama per akun Google (berganti akun Google di ponsel yang sama tidak lagi membawa username akun lama) dan tombol opsi disederhanakan menjadi Ubah Username",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.7.2/PersLrys-4.7.2.apk"
+  "description": "- Fitur Reply (balas pesan) di Obrolan Umum & Obrolan Ruang: seret pesan ke kanan lalu lepas untuk langsung membalas dengan kutipan pesan di dalam bubble\n- Fitur Tahan Pesan (Hold Spotlight): latar redup menampilkan hanya pesan yang ditahan disertai popup tindakan di sampingnya (Balas, Salin pesan, Lihat profil, Hapus untuk saya, Laporkan, dan Hapus untuk semua khusus pesan sendiri yang berubah menjadi \"Pesan telah dihapus\" bergaya miring)\n- Arsip Moderasi Admin: pesan yang dihapus pengirim tetap tercatat dan dapat dilihat oleh Admin di panel Web Admin dengan tanda \"Sudah dihapus pengirim\" untuk mencegah pelecehan/SARA meski pengguna lain tidak sempat melapor\n- Pembaruan Kartu Akun di tab Kamu (ikon profil, nama, @username) dan Halaman Profil Pengguna baru yang elegan: ubah foto profil (ambil kamera langsung atau pilih galeri), ubah nama, ubah username, toggle \"Tampilkan profil\", daftar 5 lagu teratas beserta nama artis, pop-up konfirmasi Keluar, Hapus Akun, serta melihat profil & 5 lagu teratas pengguna lain",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.7.3/PersLrys-4.7.3.apk"
 }
