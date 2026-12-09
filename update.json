@@ -1,8 +1,8 @@
 {
-  "versionName": "4.6.0",
-  "versionCode": 457,
-  "tagName": "v4.6.0",
+  "versionName": "4.6.1",
+  "versionCode": 458,
+  "tagName": "v4.6.1",
   "releaseDate": "2026-12-09",
-  "description": "- Fix transfer playlist & Lagu Disukai Spotify yang sebelumnya tidak tampil di Pustaka (perbaikan bookmarkedAt + auto-repair playlist Spotify terdahulu + flatten Pathfinder v2)\n- Redesign tab Pustaka menjadi tampilan Grid Folder / Bungkusan 2 kolom yang rapi (tidak lagi menumpuk daftar lagu ke bawah)\n- Semua playlist Spotify kini terkelompok rapi dalam 1 Folder Spotify, dan lagu/playlist lama otomatis masuk ke folder Lagu Disukai, Lagu Diunduh, serta Playlist Lama\n- Pengguna bisa rename semua folder (menu 3 titik / tahan lama), membuat Folder Kosong bertema bebas, serta menambahkan lagu langsung dari Pustaka atau pencarian YouTube Music",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.6.0/PersLrys-4.6.0.apk"
+  "description": "- Memisahkan penuh Login Akun PersLrys (Google OAuth) dari koneksi sinkronisasi YouTube Music agar tidak saling menimpa atau memutus sesi\n- Kartu Akun PersLrys baru di tab Kamu: tombol Masuk Akun PersLrys langsung tersedia saat keluar (TAMU), serta tombol Ganti Akun dan Keluar saat aktif\n- Kartu & halaman Login YouTube Music kini khusus untuk sinkronisasi pustaka (sama seperti Spotify), lengkap dengan tombol Putuskan YouTube Music secara mandiri",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.6.1/PersLrys-4.6.1.apk"
 }
