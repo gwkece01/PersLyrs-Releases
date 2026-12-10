@@ -1,8 +1,8 @@
 {
-  "versionName": "4.8.3",
-  "versionCode": 466,
-  "tagName": "v4.8.3",
-  "releaseDate": "2026-12-10",
-  "description": "- Perbaikan tampilan Mode Performa agar jauh lebih ringkas dan tidak ramai: kini tampil sebagai 1 tombol pemilih bersih dengan ringkasan bar Kelancaran & Hemat daya\n- Mengetuk Mode Performa kini membuka pop-up daftar per-list bergaya pengaturan game (Otomatis, Hemat, Seimbang, Maksimal, Kustom) lengkap dengan badge FPS, tag Rekomendasi, bar vertikal aksen bergeser halus, pratinjau live Kelancaran/Hemat daya, serta tombol Batal & Terapkan",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.3/PersLrys-4.8.3.apk"
+  "versionName": "4.8.4",
+  "versionCode": 467,
+  "tagName": "v4.8.4",
+  "releaseDate": "2026-12-11",
+  "description": "- Sistem tema terpadu baru dengan 3 pilihan bersih di seluruh aplikasi: Emerald (default), Gelap, dan Terang (menghapus mode Sistem, Palet & Warna Aksen, serta Hitam Pekat/AMOLED, serta menyelaraskan warna di seluruh layar termasuk Navigasi, Mini Player, Dengar Bersama, Profil, dan Pengaturan)\n- Redesain minimalis dan profesional halaman Performa: kartu ringkasan skor bersih, tombol penuh Terapkan performa terbaik, pemilih Mode Performa langsung melalui segmented button (Auto | Hemat | Seimbang | Maksimal | Kustom) lengkap dengan meter Kelancaran & Hemat daya, serta kontrol segmented & toggle seragam untuk Layar dan Animasi\n- Redesain halaman utama Tampilan yang ringkas tanpa scroll panjang dengan 3 kartu pratinjau tema sejajar serta 4 sub-halaman khusus dengan ringkasan dinamis (Teks & Tata Letak, Navigasi & Ikon, Pemutar, dan Pustaka)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.4/PersLrys-4.8.4.apk"
 }
