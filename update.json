@@ -1,8 +1,8 @@
 {
-  "versionName": "4.8.0",
-  "versionCode": 463,
-  "tagName": "v4.8.0",
+  "versionName": "4.8.1",
+  "versionCode": 464,
+  "tagName": "v4.8.1",
   "releaseDate": "2026-12-10",
-  "description": "- Rombak total UI Pengaturan PersLrys bergaya obsidian-teal elegan dan menghapus kartu dev, kini tersusun rapi dalam 8 menu utama: Umum, Pemutaran, Tampilan, Performa, Lirik, Dynamic Island, Data, dan Tentang PersLrys\n- Umum: pengaturan bahasa (aplikasi, konten, negara), filter konten (eksplisit, video, shorts, info artis), dan tab awal saat dibuka\n- Pemutaran: pengaturan audio lengkap, akses cepat Ekualiser & Wizard, antrean, serta Sleep Timer & Alarm Musik\n- Tampilan: fokus pada tema, palet warna, ikon aplikasi dinamis, dan kustomisasi pemutar & mini player\n- Performa: 5 profil (Otomatis, Hemat, Seimbang, Maksimal, Kustom), fitur Tes Ponsel untuk mengukur CPU/RAM/layar/frame serta menerapkan performa terbaik dalam 1 ketukan, dan kontrol animasi aplikasi\n- Lirik: pratinjau lirik real-time, pilih sumber lirik & atur urutan prioritas (drag-and-drop), ukuran teks, spasi baris, posisi, efek buram lirik tidak aktif, animasi, romanisasi & terjemahan AI\n- Dynamic Island: pratinjau langsung, atur gaya, isi, posisi (kiri/tengah/kanan + jarak atas), serta pasang langsung Widget PersLrys ke layar utama\n- Data: pengelolaan unduhan, cache lagu & gambar, cadangan/pulihkan (.backup, M3U, CSV), dan riwayat",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.0/PersLrys-4.8.0.apk"
+  "description": "- Penyelarasan tema menyeluruh di seluruh layar Pengaturan dengan layar Kamu melalui sistem token tema bersama PersLrysTokens (latar solid tanpa wash gradien, kartu & ubin ikon netral, label seksi huruf biasa, header standar 44dp, serta jaminan kontras teks >= 4.5:1)\n- Penggantian warna aksen di Pengaturan > Tampilan > Palet & Warna kini otomatis mengubah aksen secara serentak di semua layar termasuk layar Kamu dan kartu profil\n- Perombakan total layar Performa dengan komponen bersama 60fps: cincin skor 88dp single-Canvas (animasi sweep 800ms & hitung naik), 4 metrik performa beranimasi stagger, 5 mode performa dengan bar vertikal aksen bergeser halus (tanpa radio button), kontrol segmen 44dp dengan pill geser, sakelar spring, snackbar pill konfirmasi, serta opsi Overlay Performa (FPS & frame time real-time)\n- Penghapusan bagian Widget Layar Utama di pengaturan Dynamic Island agar lebih ringkas (fokus pada Gaya, Isi, dan Posisi)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.1/PersLrys-4.8.1.apk"
 }
