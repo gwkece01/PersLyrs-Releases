@@ -1,8 +1,8 @@
 {
-  "versionName": "4.7.3",
-  "versionCode": 462,
-  "tagName": "v4.7.3",
+  "versionName": "4.8.0",
+  "versionCode": 463,
+  "tagName": "v4.8.0",
   "releaseDate": "2026-12-10",
-  "description": "- Fitur Reply (balas pesan) di Obrolan Umum & Obrolan Ruang: seret pesan ke kanan lalu lepas untuk langsung membalas dengan kutipan pesan di dalam bubble\n- Fitur Tahan Pesan (Hold Spotlight): latar redup menampilkan hanya pesan yang ditahan disertai popup tindakan di sampingnya (Balas, Salin pesan, Lihat profil, Hapus untuk saya, Laporkan, dan Hapus untuk semua khusus pesan sendiri yang berubah menjadi \"Pesan telah dihapus\" bergaya miring)\n- Arsip Moderasi Admin: pesan yang dihapus pengirim tetap tercatat dan dapat dilihat oleh Admin di panel Web Admin dengan tanda \"Sudah dihapus pengirim\" untuk mencegah pelecehan/SARA meski pengguna lain tidak sempat melapor\n- Pembaruan Kartu Akun di tab Kamu (ikon profil, nama, @username) dan Halaman Profil Pengguna baru yang elegan: ubah foto profil (ambil kamera langsung atau pilih galeri), ubah nama, ubah username, toggle \"Tampilkan profil\", daftar 5 lagu teratas beserta nama artis, pop-up konfirmasi Keluar, Hapus Akun, serta melihat profil & 5 lagu teratas pengguna lain",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.7.3/PersLrys-4.7.3.apk"
+  "description": "- Rombak total UI Pengaturan PersLrys bergaya obsidian-teal elegan dan menghapus kartu dev, kini tersusun rapi dalam 8 menu utama: Umum, Pemutaran, Tampilan, Performa, Lirik, Dynamic Island, Data, dan Tentang PersLrys\n- Umum: pengaturan bahasa (aplikasi, konten, negara), filter konten (eksplisit, video, shorts, info artis), dan tab awal saat dibuka\n- Pemutaran: pengaturan audio lengkap, akses cepat Ekualiser & Wizard, antrean, serta Sleep Timer & Alarm Musik\n- Tampilan: fokus pada tema, palet warna, ikon aplikasi dinamis, dan kustomisasi pemutar & mini player\n- Performa: 5 profil (Otomatis, Hemat, Seimbang, Maksimal, Kustom), fitur Tes Ponsel untuk mengukur CPU/RAM/layar/frame serta menerapkan performa terbaik dalam 1 ketukan, dan kontrol animasi aplikasi\n- Lirik: pratinjau lirik real-time, pilih sumber lirik & atur urutan prioritas (drag-and-drop), ukuran teks, spasi baris, posisi, efek buram lirik tidak aktif, animasi, romanisasi & terjemahan AI\n- Dynamic Island: pratinjau langsung, atur gaya, isi, posisi (kiri/tengah/kanan + jarak atas), serta pasang langsung Widget PersLrys ke layar utama\n- Data: pengelolaan unduhan, cache lagu & gambar, cadangan/pulihkan (.backup, M3U, CSV), dan riwayat",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.0/PersLrys-4.8.0.apk"
 }
