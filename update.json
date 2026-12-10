@@ -1,8 +1,8 @@
 {
-  "versionName": "4.8.1",
-  "versionCode": 464,
-  "tagName": "v4.8.1",
+  "versionName": "4.8.2",
+  "versionCode": 465,
+  "tagName": "v4.8.2",
   "releaseDate": "2026-12-10",
-  "description": "- Penyelarasan tema menyeluruh di seluruh layar Pengaturan dengan layar Kamu melalui sistem token tema bersama PersLrysTokens (latar solid tanpa wash gradien, kartu & ubin ikon netral, label seksi huruf biasa, header standar 44dp, serta jaminan kontras teks >= 4.5:1)\n- Penggantian warna aksen di Pengaturan > Tampilan > Palet & Warna kini otomatis mengubah aksen secara serentak di semua layar termasuk layar Kamu dan kartu profil\n- Perombakan total layar Performa dengan komponen bersama 60fps: cincin skor 88dp single-Canvas (animasi sweep 800ms & hitung naik), 4 metrik performa beranimasi stagger, 5 mode performa dengan bar vertikal aksen bergeser halus (tanpa radio button), kontrol segmen 44dp dengan pill geser, sakelar spring, snackbar pill konfirmasi, serta opsi Overlay Performa (FPS & frame time real-time)\n- Penghapusan bagian Widget Layar Utama di pengaturan Dynamic Island agar lebih ringkas (fokus pada Gaya, Isi, dan Posisi)",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.1/PersLrys-4.8.1.apk"
+  "description": "- Menu Performa kini jauh lebih interaktif: pemilihan Mode Performa (Otomatis, Hemat, Seimbang, Maksimal, Kustom) dilengkapi laci live berisi bar Kelancaran vs Hemat daya, umpan balik haptic, chip kontrol cepat langsung di dalam mode Kustom (FPS, Animasi, Buram, Kaca), tombol Kalibrasi ulang untuk Otomatis, dan pintasan Ubah manual\n- Kartu skor & 4 metrik performa (CPU, RAM, Layar maks, Frame UI) kini dapat diketuk untuk membuka inspektor live: Uji cepat CPU, Segarkan RAM, daftar refresh rate layar, serta grafik sparkline frame-time real-time\n- Sandbox interaktif \"Coba rasa animasi\" pada seksi Animasi untuk langsung merasakan perbedaan Penuh / Ringkas / Mati, efek Buram, dan Kaca transparan, serta strip \"Uji kehalusan layar\" real-time pada seksi Layar\n- Perbaikan Ikon Aplikasi Dinamis di menu Tampilan: pengaktifan/penonaktifan ikon kini dijadwalkan dan diubah diam-diam di latar belakang saat aplikasi ditinggalkan, sehingga pengguna tidak lagi dikeluarkan dari aplikasi",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.2/PersLrys-4.8.2.apk"
 }
