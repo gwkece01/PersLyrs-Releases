@@ -1,8 +1,8 @@
 {
-  "versionName": "4.8.5",
-  "versionCode": 468,
-  "tagName": "v4.8.5",
+  "versionName": "4.8.6",
+  "versionCode": 469,
+  "tagName": "v4.8.6",
   "releaseDate": "2026-12-14",
-  "description": "- Perbaikan bug visual pada tema Emerald agar warna aksen tidak lagi bocor ke layar lain saat tema Gelap atau Terang aktif\n- Penyelarasan konsistensi warna pada layar Pustaka, Pemutar (Sampul, Lirik, Chord), navigasi bawah, dan komponen bersama",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.5/PersLrys-4.8.5.apk"
+  "description": "- Perbaikan Dynamic Island agar hanya aktif saat pengguna berada di luar aplikasi dan aplikasi masih berjalan di latar belakang\n- Perbaikan pemutaran musik dan proses latar belakang agar langsung berhenti saat aplikasi ditutup dari Recents\n- Tambahan gestur seret ke kanan pada Dynamic Island di luar aplikasi untuk menghentikan musik dan menutup aplikasi",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.6/PersLrys-4.8.6.apk"
 }
