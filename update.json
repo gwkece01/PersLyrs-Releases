@@ -1,8 +1,8 @@
 {
-  "versionName": "4.8.4",
-  "versionCode": 467,
-  "tagName": "v4.8.4",
-  "releaseDate": "2026-12-11",
-  "description": "- Sistem tema terpadu baru dengan 3 pilihan bersih di seluruh aplikasi: Emerald (default), Gelap, dan Terang (menghapus mode Sistem, Palet & Warna Aksen, serta Hitam Pekat/AMOLED, serta menyelaraskan warna di seluruh layar termasuk Navigasi, Mini Player, Dengar Bersama, Profil, dan Pengaturan)\n- Redesain minimalis dan profesional halaman Performa: kartu ringkasan skor bersih, tombol penuh Terapkan performa terbaik, pemilih Mode Performa langsung melalui segmented button (Auto | Hemat | Seimbang | Maksimal | Kustom) lengkap dengan meter Kelancaran & Hemat daya, serta kontrol segmented & toggle seragam untuk Layar dan Animasi\n- Redesain halaman utama Tampilan yang ringkas tanpa scroll panjang dengan 3 kartu pratinjau tema sejajar serta 4 sub-halaman khusus dengan ringkasan dinamis (Teks & Tata Letak, Navigasi & Ikon, Pemutar, dan Pustaka)",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.4/PersLrys-4.8.4.apk"
+  "versionName": "4.8.5",
+  "versionCode": 468,
+  "tagName": "v4.8.5",
+  "releaseDate": "2026-12-14",
+  "description": "- Perbaikan bug visual pada tema Emerald agar warna aksen tidak lagi bocor ke layar lain saat tema Gelap atau Terang aktif\n- Penyelarasan konsistensi warna pada layar Pustaka, Pemutar (Sampul, Lirik, Chord), navigasi bawah, dan komponen bersama",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.5/PersLrys-4.8.5.apk"
 }
