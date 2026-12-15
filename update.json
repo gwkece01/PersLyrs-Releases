@@ -1,8 +1,8 @@
 {
-  "versionName": "4.8.7",
-  "versionCode": 470,
-  "tagName": "v4.8.7",
-  "releaseDate": "2026-12-15",
-  "description": "- Perbaikan Scan QR dan gabung ruang Dengar Bersama menggunakan kode agar langsung masuk ke tampilan ruang\n- Pemindahan tombol Dengar Bersama ke bilah navigasi bawah (downbar) agar akses lebih cepat\n- Perbaikan kartu login YouTube Music agar warna merah hanya aktif di tema Emerald dan selaras dengan tema Gelap/Terang, serta penyempurnaan palet Tema Terang\n- Peningkatan Studio Poster: setiap kartu lagu kini dapat digeser, diperbesar, dan diputar secara independen\n- Perbaikan tombol tutup pemutar di sisi kiri Sampul serta penghapusan notifikasi teks saat menyembunyikan pemutar\n- Penyatuan tampilan menu Pencarian (\"Telusuri Judul Lagu\") dengan daftar Rekomendasi Lagu di bawah riwayat pencarian",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.7/PersLrys-4.8.7.apk"
+  "versionName": "4.8.8",
+  "versionCode": 471,
+  "tagName": "v4.8.8",
+  "releaseDate": "2026-12-16",
+  "description": "- Fitur baru Sinkron Playlist ke PersLrys Windows di menu Kamu (di bawah Aktivitas & Musik): pindai kode QR atau masukkan 6 huruf kode dari PersLrys Windows untuk mengirim seluruh folder playlist & lagu disukai secara instan ke PC",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.8/PersLrys-4.8.8.apk"
 }
