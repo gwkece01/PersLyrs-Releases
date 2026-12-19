@@ -1,8 +1,8 @@
 {
-  "versionName": "4.8.8",
-  "versionCode": 471,
-  "tagName": "v4.8.8",
-  "releaseDate": "2026-12-16",
-  "description": "- Fitur baru Sinkron Playlist ke PersLrys Windows di menu Kamu (di bawah Aktivitas & Musik): pindai kode QR atau masukkan 6 huruf kode dari PersLrys Windows untuk mengirim seluruh folder playlist & lagu disukai secara instan ke PC",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.8/PersLrys-4.8.8.apk"
+  "versionName": "4.8.9",
+  "versionCode": 472,
+  "tagName": "v4.8.9",
+  "releaseDate": "2026-12-19",
+  "description": "- Tampilan Beranda lebih rapi & lega: Panggilan Cepat 2x3 tanpa teks menimpa sampul, rak Lanjut Dengarkan 140dp dengan snap halus, dan daftar rekomendasi vertikal seragam\n- Menghapus tombol melayang Acak Lagu & Kenali Musik di Beranda (Kenali Musik tetap tersedia di Pengaturan > Umum)\n- Efek Bubble Glass nyata pada Bilah Navigasi Bawah & Mini Player dengan blur backdrop real-time, tombol Cari lingkaran terpisah, dan lensa tab aktif bergeser halus\n- Menambahkan tombol Website Resmi (bempersite.my.id) di menu Tentang PersLrys",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.9/PersLrys-4.8.9.apk"
 }
