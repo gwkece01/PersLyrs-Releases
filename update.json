@@ -1,8 +1,8 @@
 {
-  "versionName": "4.8.9",
-  "versionCode": 472,
-  "tagName": "v4.8.9",
+  "versionName": "4.9.0",
+  "versionCode": 473,
+  "tagName": "v4.9.0",
   "releaseDate": "2026-12-19",
-  "description": "- Tampilan Beranda lebih rapi & lega: Panggilan Cepat 2x3 tanpa teks menimpa sampul, rak Lanjut Dengarkan 140dp dengan snap halus, dan daftar rekomendasi vertikal seragam\n- Menghapus tombol melayang Acak Lagu & Kenali Musik di Beranda (Kenali Musik tetap tersedia di Pengaturan > Umum)\n- Efek Bubble Glass nyata pada Bilah Navigasi Bawah & Mini Player dengan blur backdrop real-time, tombol Cari lingkaran terpisah, dan lensa tab aktif bergeser halus\n- Menambahkan tombol Website Resmi (bempersite.my.id) di menu Tentang PersLrys",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.8.9/PersLrys-4.8.9.apk"
+  "description": "- Fitur Kustomisasi Downbar di menu Tampilan > Navigasi & Ikon lengkap dengan pratinjau langsung\n- Pilihan model downbar: Bulat, Kotak, atau Kartu Terpisah untuk setiap menu navigasi\n- Penyesuaian ukuran downbar (Kecil, Sedang, Besar) dan 8 pilihan warna kustom\n- Terhubung penuh dengan Bilah Navigasi Kaca (Bubble Glass), Navigasi Ramping, dan pengaturan Performa",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.9.0/PersLrys-4.9.0.apk"
 }
