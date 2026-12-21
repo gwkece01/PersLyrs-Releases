@@ -1,8 +1,8 @@
 {
-  "versionName": "4.9.0",
-  "versionCode": 473,
-  "tagName": "v4.9.0",
-  "releaseDate": "2026-12-19",
-  "description": "- Fitur Kustomisasi Downbar di menu Tampilan > Navigasi & Ikon lengkap dengan pratinjau langsung\n- Pilihan model downbar: Bulat, Kotak, atau Kartu Terpisah untuk setiap menu navigasi\n- Penyesuaian ukuran downbar (Kecil, Sedang, Besar) dan 8 pilihan warna kustom\n- Terhubung penuh dengan Bilah Navigasi Kaca (Bubble Glass), Navigasi Ramping, dan pengaturan Performa",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.9.0/PersLrys-4.9.0.apk"
+  "versionName": "4.9.1",
+  "versionCode": 474,
+  "tagName": "v4.9.1",
+  "releaseDate": "2026-12-21",
+  "description": "- Penghapusan fitur Studio Poster agar aplikasi lebih ringan dan ringkas\n- Peningkatan stabilitas menu pemutar dan navigasi",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v4.9.1/PersLrys-4.9.1.apk"
 }
