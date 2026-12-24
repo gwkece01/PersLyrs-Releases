@@ -1,8 +1,8 @@
 {
-  "versionName": "5.0.1",
-  "versionCode": 476,
-  "tagName": "v5.0.1",
+  "versionName": "5.0.2",
+  "versionCode": 477,
+  "tagName": "v5.0.2",
   "releaseDate": "2026-12-24",
-  "description": "- Perbaikan besar Mode Karaoke: ganti filter EQ/center-cancel dengan pemisahan vokal AI on-device (MDX-Net ONNX, unduh model sekali saat pertama aktif)\n- Musik instrumental tetap jernih full-bandwidth (bass, mid, dan treble utuh) dengan volume setara lagu asli, baik untuk lagu biasa maupun remix\n- Perpindahan Asli <-> Karaoke mulus di detik yang sama, dilengkapi cache instrumental per lagu, indikator progres pemrosesan, dan fallback otomatis ke lagu asli jika gagal\n- Perbaikan notifikasi toast Mode Karaoke yang sebelumnya terbalik saat diaktifkan",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.0.1/PersLrys-5.0.1.apk"
+  "description": "- Unduhan pembaruan kini berjalan di latar belakang dengan notifikasi progres, auto-resume saat WiFi lambat/terputus, dan otomatis memasang saat selesai\n- Menu Tentang PersLrys kini menyimpan hasil unduhan dan langsung menampilkan tombol Pasang atau Lanjutkan Unduhan\n- Optimasi ramah HP spek rendah: ukuran APK dipangkas hampir setengahnya, RAM engine AI Karaoke dilepas otomatis setelah selesai memproses, dan prioritas CPU latar belakang agar UI tetap mulus",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.0.2/PersLrys-5.0.2.apk"
 }
