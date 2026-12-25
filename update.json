@@ -1,8 +1,8 @@
 {
-  "versionName": "5.0.2",
-  "versionCode": 477,
-  "tagName": "v5.0.2",
-  "releaseDate": "2026-12-24",
-  "description": "- Unduhan pembaruan kini berjalan di latar belakang dengan notifikasi progres, auto-resume saat WiFi lambat/terputus, dan otomatis memasang saat selesai\n- Menu Tentang PersLrys kini menyimpan hasil unduhan dan langsung menampilkan tombol Pasang atau Lanjutkan Unduhan\n- Optimasi ramah HP spek rendah: ukuran APK dipangkas hampir setengahnya, RAM engine AI Karaoke dilepas otomatis setelah selesai memproses, dan prioritas CPU latar belakang agar UI tetap mulus",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.0.2/PersLrys-5.0.2.apk"
+    "versionName":  "5.0.3",
+    "versionCode":  478,
+    "tagName":  "v5.0.3",
+    "releaseDate":  "2026-12-25",
+    "description":  "- Penataan ulang menu Saya: kartu Sinkronisasi Pustaka (YouTube Music \u0026 Spotify) kini ringkas di bawah profil dan Ekualiser diringkas ke menu pemutar\n- Halaman Profil kini mendukung mode Tamu serta dilengkapi tombol pintasan Riwayat \u0026 Statistik di kanan atas\n- Penambahan fitur Lapor Bug \u0026 Request Fitur langsung di menu Tentang PersLrys\n- Penyempurnaan tampilan Dynamic Island agar lebih selaras dengan tema aktif",
+    "downloadUrl":  "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.0.3/PersLrys-5.0.3.apk"
 }
