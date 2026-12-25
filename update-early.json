@@ -1,0 +1,9 @@
+{
+  "versionName": "5.0.4",
+  "versionCode": 479,
+  "tagName": "v5.0.4",
+  "releaseDate": "2026-12-25",
+  "channel": "early-access",
+  "description": "- Early Access: Sistem Border Avatar baru (9 border dengan raritas Biasa hingga Legendaris, pratinjau langsung di foto profil, dan tampil konsisten di Profil, Kamu, serta Dengar Bersama)\n- Early Access: Mata uang \"Nada\" lengkap dengan riwayat buku besar (ledger), Toko Border dengan pembelian atomik, serta Sistem Misi (Harian, Mingguan, Pencapaian, Event) berbasis waktu WIB server\n- Saluran pembaruan Early Access otomatis bagi akun yang terdaftar di daftar Early Access\n- Perbaikan login YouTube Music (langsung pilih akun lewat AccountChooser tanpa ketik ulang sandi)\n- Penataan ulang urutan kartu di menu Tentang PersLrys (Developer paling atas, Lapor Bug & Request Fitur paling bawah)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.0.4/PersLrys-5.0.4.apk"
+}
