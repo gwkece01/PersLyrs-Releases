@@ -1,10 +1,17 @@
 {
-  "versionName": "5.1.0",
-  "versionCode": 510,
-  "tagName": "v5.1.0",
+  "versionName": "5.1.1",
+  "versionCode": 511,
+  "tagName": "v5.1.1",
   "releaseDate": "2026-12-29",
-  "description": "- Sistem Border Avatar, mata uang Nada, Studio Nada & Border, Toko Border, dan Sistem Misi dengan reset WIB otomatis\n- Banner Profil kustom mendukung foto, Live Photo, MP4 (dengan editor geser & zoom), dan preset tema\n- Kotak Masuk (Mailbox) visual dengan pratinjau border adaptif serta Sistem Teman menggunakan User ID 5 digit\n- Redesain halaman Profil dengan grid 3 kolom untuk Sering Diputar, Disukai, dan Pustaka\n- Lapor Bug & Request Fitur otomatis menyertakan info model ponsel & versi Android serta lampiran screenshot opsional\n- Halaman khusus Catatan Pembaruan (Changelog) dan Pop-up Pengumuman jarak jauh dari server\n- Sertifikat keamanan resmi PersLrys dengan pembaruan dalam aplikasi (PackageInstaller.Session) dan dukungan Delta Patch",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.0/PersLrys-5.1.0.apk",
+  "description": "- Perbaikan crash database (SQLiteConstraintException) saat memulihkan playlist cloud setelah login akun\n- Tersedia update Delta Patch ringan dari v5.1.0 ke v5.1.1 (~10.7 MB)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.1/PersLrys-5.1.1.apk",
   "size": 60643775,
-  "sha256": "bc96431b7f62d40f03cb053684bbd44d1cd29d5e1f5eb4f2bfb1c752a4334d54"
+  "sha256": "f3451b1e1ccd0eb02f4a49388709bd13be79307316bb5ad5d4bbf4e880a4710d",
+  "patch": {
+    "baseVersionCode": 510,
+    "baseSha256": "bc96431b7f62d40f03cb053684bbd44d1cd29d5e1f5eb4f2bfb1c752a4334d54",
+    "targetSha256": "f3451b1e1ccd0eb02f4a49388709bd13be79307316bb5ad5d4bbf4e880a4710d",
+    "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.1/PersLrys-5.1.0-to-5.1.1.plpatch",
+    "size": 11194990
+  }
 }
