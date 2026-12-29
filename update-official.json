@@ -1,17 +1,17 @@
 {
-  "versionName": "5.1.1",
-  "versionCode": 511,
-  "tagName": "v5.1.1",
+  "versionName": "5.1.2",
+  "versionCode": 512,
+  "tagName": "v5.1.2",
   "releaseDate": "2026-12-29",
-  "description": "- Perbaikan crash database (SQLiteConstraintException) saat memulihkan playlist cloud setelah login akun\n- Tersedia update Delta Patch ringan dari v5.1.0 ke v5.1.1 (~10.7 MB)",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.1/PersLrys-5.1.1.apk",
-  "size": 60643775,
-  "sha256": "f3451b1e1ccd0eb02f4a49388709bd13be79307316bb5ad5d4bbf4e880a4710d",
+  "description": "- Username Dengar Bersama kini otomatis dipulihkan dari akun cloud saat keluar dan masuk kembali tanpa meminta username baru\n- Menyembunyikan tampilan URL server di Pengaturan Dengar Bersama agar lebih rapi\n- Tersedia update Delta Patch ringan dari v5.1.1 ke v5.1.2 (~10.7 MB)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.2/PersLrys-5.1.2.apk",
+  "size": 60637751,
+  "sha256": "6c37bdc9595c66ad58ecf979c4e8cffb2d947704d55ac2b12a004ddc5022292c",
   "patch": {
-    "baseVersionCode": 510,
-    "baseSha256": "bc96431b7f62d40f03cb053684bbd44d1cd29d5e1f5eb4f2bfb1c752a4334d54",
-    "targetSha256": "f3451b1e1ccd0eb02f4a49388709bd13be79307316bb5ad5d4bbf4e880a4710d",
-    "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.1/PersLrys-5.1.0-to-5.1.1.plpatch",
-    "size": 11194990
+    "baseVersionCode": 511,
+    "baseSha256": "f3451b1e1ccd0eb02f4a49388709bd13be79307316bb5ad5d4bbf4e880a4710d",
+    "targetSha256": "6c37bdc9595c66ad58ecf979c4e8cffb2d947704d55ac2b12a004ddc5022292c",
+    "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.2/PersLrys-5.1.1-to-5.1.2.plpatch",
+    "size": 11192274
   }
 }
