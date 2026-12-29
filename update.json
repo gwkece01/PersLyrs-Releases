@@ -1,8 +1,10 @@
 {
-    "versionName":  "5.0.3",
-    "versionCode":  478,
-    "tagName":  "v5.0.3",
-    "releaseDate":  "2026-12-25",
-    "description":  "- Penataan ulang menu Saya: kartu Sinkronisasi Pustaka (YouTube Music \u0026 Spotify) kini ringkas di bawah profil dan Ekualiser diringkas ke menu pemutar\n- Halaman Profil kini mendukung mode Tamu serta dilengkapi tombol pintasan Riwayat \u0026 Statistik di kanan atas\n- Penambahan fitur Lapor Bug \u0026 Request Fitur langsung di menu Tentang PersLrys\n- Penyempurnaan tampilan Dynamic Island agar lebih selaras dengan tema aktif",
-    "downloadUrl":  "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.0.3/PersLrys-5.0.3.apk"
+  "versionName": "5.0.4",
+  "versionCode": 479,
+  "tagName": "v5.0.4-bridge",
+  "releaseDate": "2026-12-29",
+  "description": "- Pembaruan jembatan untuk pindah ke PersLrys Resmi v5.1.0 (sertifikat keamanan resmi & paket baru)\n- Seluruh fitur baru Beta kini hadir di PersLrys Resmi v5.1.0: Border Avatar, Toko Nada, Misi, Banner Profil, Kotak Masuk visual, Teman (User ID 5 digit), Lapor Bug dengan screenshot, dan Pop-up Pengumuman\n- Data akun cloud (foto profil, lagu disukai, pustaka, Nada, Border, & Banner) tetap aman saat login kembali",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.0.4-bridge/PersLrys-5.0.4-bridge.apk",
+  "size": 60627399,
+  "sha256": "3c900489de80d66ceb495bf405783f3c9c7e2dd54de3842d133cd0b15a4344b3"
 }

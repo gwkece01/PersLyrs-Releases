@@ -1,0 +1,10 @@
+{
+  "versionName": "5.1.0",
+  "versionCode": 510,
+  "tagName": "v5.1.0",
+  "releaseDate": "2026-12-29",
+  "description": "- Sistem Border Avatar, mata uang Nada, Studio Nada & Border, Toko Border, dan Sistem Misi dengan reset WIB otomatis\n- Banner Profil kustom mendukung foto, Live Photo, MP4 (dengan editor geser & zoom), dan preset tema\n- Kotak Masuk (Mailbox) visual dengan pratinjau border adaptif serta Sistem Teman menggunakan User ID 5 digit\n- Redesain halaman Profil dengan grid 3 kolom untuk Sering Diputar, Disukai, dan Pustaka\n- Lapor Bug & Request Fitur otomatis menyertakan info model ponsel & versi Android serta lampiran screenshot opsional\n- Halaman khusus Catatan Pembaruan (Changelog) dan Pop-up Pengumuman jarak jauh dari server\n- Sertifikat keamanan resmi PersLrys dengan pembaruan dalam aplikasi (PackageInstaller.Session) dan dukungan Delta Patch",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.0/PersLrys-5.1.0.apk",
+  "size": 60643775,
+  "sha256": "bc96431b7f62d40f03cb053684bbd44d1cd29d5e1f5eb4f2bfb1c752a4334d54"
+}
