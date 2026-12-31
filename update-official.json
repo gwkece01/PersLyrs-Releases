@@ -1,17 +1,17 @@
 {
-  "versionName": "5.1.5",
-  "versionCode": 515,
-  "tagName": "v5.1.5",
-  "releaseDate": "2026-12-31",
-  "description": "- Animasi pembuka (intro) interaktif spesial Malam Tahun Baru 2027 tepat pukul 00:00 (aktif otomatis saat cold start maupun ketika aplikasi sedang terbuka)\n- Hitung mundur interaktif: ketuk angka 3 -> ketuk angka 2 -> tekan & tahan angka 1 hingga cincin emas penuh untuk meluncurkan kembang api & animasi perayaan 2027 dengan sentuhan visual musik halus\n- Tersedia update Delta Patch ringan dari v5.1.4 ke v5.1.5 (~10.8 MB)",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.5/PersLrys-5.1.5.apk",
+  "versionName": "5.1.6",
+  "versionCode": 516,
+  "tagName": "v5.1.6",
+  "releaseDate": "2027-01-01",
+  "description": "- Perbaikan bug pemilihan tema agar pilihan tema tetap tersimpan saat aplikasi dibuka ulang\n- Tersedia update Delta Patch ringan dari v5.1.5 ke v5.1.6 (~10.8 MB)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.6/PersLrys-5.1.6.apk",
   "size": 60734984,
-  "sha256": "c8e2572acc08ebda33cd97dff7d812d9e8eafd798bf2386e7190071590dc8573",
+  "sha256": "fb3c0b97f3f578cde79c0b04b48f6b6e27986d9d8e1089ac6ff55c35453e9d41",
   "patch": {
-    "baseVersionCode": 514,
-    "baseSha256": "68fee8e8db4f884f3fdf858d329c7b8302d2d205503ad5f4fad0f4580406cb3b",
-    "targetSha256": "c8e2572acc08ebda33cd97dff7d812d9e8eafd798bf2386e7190071590dc8573",
-    "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.5/PersLrys-5.1.4-to-5.1.5.plpatch",
-    "size": 11294720
+    "baseVersionCode": 515,
+    "baseSha256": "c8e2572acc08ebda33cd97dff7d812d9e8eafd798bf2386e7190071590dc8573",
+    "targetSha256": "fb3c0b97f3f578cde79c0b04b48f6b6e27986d9d8e1089ac6ff55c35453e9d41",
+    "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.6/PersLrys-5.1.5-to-5.1.6.plpatch",
+    "size": 11294434
   }
 }
