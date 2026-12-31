@@ -1,17 +1,17 @@
 {
-  "versionName": "5.1.4",
-  "versionCode": 514,
-  "tagName": "v5.1.4",
+  "versionName": "5.1.5",
+  "versionCode": 515,
+  "tagName": "v5.1.5",
   "releaseDate": "2026-12-31",
-  "description": "- Menghapus fitur bagikan lagu di Obrolan Umum dan Obrolan Ruang Dengar Bersama agar khusus tersedia di Chat Pribadi (DM)\n- Tersedia update Delta Patch ringan dari v5.1.3 ke v5.1.4 (~10.8 MB)",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.4/PersLrys-5.1.4.apk",
-  "size": 60718600,
-  "sha256": "68fee8e8db4f884f3fdf858d329c7b8302d2d205503ad5f4fad0f4580406cb3b",
+  "description": "- Animasi pembuka (intro) interaktif spesial Malam Tahun Baru 2027 tepat pukul 00:00 (aktif otomatis saat cold start maupun ketika aplikasi sedang terbuka)\n- Hitung mundur interaktif: ketuk angka 3 -> ketuk angka 2 -> tekan & tahan angka 1 hingga cincin emas penuh untuk meluncurkan kembang api & animasi perayaan 2027 dengan sentuhan visual musik halus\n- Tersedia update Delta Patch ringan dari v5.1.4 ke v5.1.5 (~10.8 MB)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.5/PersLrys-5.1.5.apk",
+  "size": 60734984,
+  "sha256": "c8e2572acc08ebda33cd97dff7d812d9e8eafd798bf2386e7190071590dc8573",
   "patch": {
-    "baseVersionCode": 513,
-    "baseSha256": "d9a7889ffad81c445faacb9018b10dfb5fa6f3382aff68699b16eeae9d2dadde",
-    "targetSha256": "68fee8e8db4f884f3fdf858d329c7b8302d2d205503ad5f4fad0f4580406cb3b",
-    "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.4/PersLrys-5.1.3-to-5.1.4.plpatch",
-    "size": 11271177
+    "baseVersionCode": 514,
+    "baseSha256": "68fee8e8db4f884f3fdf858d329c7b8302d2d205503ad5f4fad0f4580406cb3b",
+    "targetSha256": "c8e2572acc08ebda33cd97dff7d812d9e8eafd798bf2386e7190071590dc8573",
+    "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.5/PersLrys-5.1.4-to-5.1.5.plpatch",
+    "size": 11294720
   }
 }
