@@ -1,17 +1,17 @@
 {
-  "versionName": "5.1.3",
-  "versionCode": 513,
-  "tagName": "v5.1.3",
-  "releaseDate": "2026-12-30",
-  "description": "- Halaman khusus Teman 2 tab (Daftar Teman & Cari Teman via nama/@username atau ID 5 digit) serta pintasan Teman & mini-card profil di Dengar Bersama\n- Fitur Chat Pribadi (DM) Real-Time dengan status online 'Aktif sekarang', ikon centang bertumpuk 3 status (terkirim/aktif/dibaca), kuota 3 pesan non-teman (Permintaan Pesan), dan reaksi emoji\n- Fitur balas pesan (reply) dengan geser kanan atau tekan lama, serta ketuk kotak kutipan balasan untuk langsung lompat & menyorot pesan aslinya di DM maupun Dengar Bersama\n- Kartu Lagu di chat memutar audio langsung di dalam kartu tanpa mengganti MiniPlayer, plus Stiker PersLrys & Stiker Kustom (crop 1:1 interaktif + impor folder WA maks. 30/akun)\n- Menghapus tab Emoji di baki stiker, menyederhanakan tombol Teman di Profil, dan memperbaiki tata letak tombol aksi di profil pengguna lain\n- Tersedia update Delta Patch ringan dari v5.1.2 ke v5.1.3 (~10.8 MB)",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.3/PersLrys-5.1.3.apk",
+  "versionName": "5.1.4",
+  "versionCode": 514,
+  "tagName": "v5.1.4",
+  "releaseDate": "2026-12-31",
+  "description": "- Menghapus fitur bagikan lagu di Obrolan Umum dan Obrolan Ruang Dengar Bersama agar khusus tersedia di Chat Pribadi (DM)\n- Tersedia update Delta Patch ringan dari v5.1.3 ke v5.1.4 (~10.8 MB)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.4/PersLrys-5.1.4.apk",
   "size": 60718600,
-  "sha256": "d9a7889ffad81c445faacb9018b10dfb5fa6f3382aff68699b16eeae9d2dadde",
+  "sha256": "68fee8e8db4f884f3fdf858d329c7b8302d2d205503ad5f4fad0f4580406cb3b",
   "patch": {
-    "baseVersionCode": 512,
-    "baseSha256": "6c37bdc9595c66ad58ecf979c4e8cffb2d947704d55ac2b12a004ddc5022292c",
-    "targetSha256": "d9a7889ffad81c445faacb9018b10dfb5fa6f3382aff68699b16eeae9d2dadde",
-    "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.3/PersLrys-5.1.2-to-5.1.3.plpatch",
-    "size": 11273951
+    "baseVersionCode": 513,
+    "baseSha256": "d9a7889ffad81c445faacb9018b10dfb5fa6f3382aff68699b16eeae9d2dadde",
+    "targetSha256": "68fee8e8db4f884f3fdf858d329c7b8302d2d205503ad5f4fad0f4580406cb3b",
+    "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.4/PersLrys-5.1.3-to-5.1.4.plpatch",
+    "size": 11271177
   }
 }
