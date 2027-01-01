@@ -1,17 +1,17 @@
 {
-  "versionName": "5.1.6",
-  "versionCode": 516,
-  "tagName": "v5.1.6",
+  "versionName": "5.1.7",
+  "versionCode": 517,
+  "tagName": "v5.1.7",
   "releaseDate": "2027-01-01",
-  "description": "- Perbaikan bug pemilihan tema agar pilihan tema tetap tersimpan saat aplikasi dibuka ulang\n- Tersedia update Delta Patch ringan dari v5.1.5 ke v5.1.6 (~10.8 MB)",
-  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.6/PersLrys-5.1.6.apk",
+  "description": "- Menonaktifkan animasi intro khusus Tahun Baru 2027 dan kembali ke tampilan pembuka standar PersLrys\n- Tersedia update Delta Patch ringan dari v5.1.6 ke v5.1.7 (~10.8 MB)",
+  "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.7/PersLrys-5.1.7.apk",
   "size": 60734984,
-  "sha256": "fb3c0b97f3f578cde79c0b04b48f6b6e27986d9d8e1089ac6ff55c35453e9d41",
+  "sha256": "a624f8e2765d1e100fe407acaa2fa9445e49377c4579c76610bd780d790acac7",
   "patch": {
-    "baseVersionCode": 515,
-    "baseSha256": "c8e2572acc08ebda33cd97dff7d812d9e8eafd798bf2386e7190071590dc8573",
-    "targetSha256": "fb3c0b97f3f578cde79c0b04b48f6b6e27986d9d8e1089ac6ff55c35453e9d41",
-    "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.6/PersLrys-5.1.5-to-5.1.6.plpatch",
-    "size": 11294434
+    "baseVersionCode": 516,
+    "baseSha256": "fb3c0b97f3f578cde79c0b04b48f6b6e27986d9d8e1089ac6ff55c35453e9d41",
+    "targetSha256": "a624f8e2765d1e100fe407acaa2fa9445e49377c4579c76610bd780d790acac7",
+    "downloadUrl": "https://github.com/gwkece01/PersLyrs-Releases/releases/download/v5.1.7/PersLrys-5.1.6-to-5.1.7.plpatch",
+    "size": 11293720
   }
 }
